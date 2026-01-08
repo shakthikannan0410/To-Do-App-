@@ -1,0 +1,256 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To Do App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:red;
+        }
+
+        .container {
+            width: 350px;
+            margin: 100px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input {
+            width: 70%;
+            padding: 8px;
+        }
+
+        button {
+            padding: 8px;
+            cursor: pointer;
+        }
+
+        ul {
+            padding: 0;
+        }
+
+        li {
+            list-style: none;
+            margin: 8px 0;
+            background: greenyellow;
+            padding: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 5px;
+        }
+
+        .delete {
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 4px 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>To-Do List</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script>
+    function addTask() {
+        let input = document.getElementById("taskInput");
+        let task = input.value;
+
+        if (task === "") {
+            alert("Please enter a task");
+            return;
+        }
+
+        let li = document.createElement("li");
+        li.innerText = task;
+
+        let deleteBtn = document.createElement("button");
+        deleteBtn.innerText = "Delete";
+        deleteBtn.className = "delete";
+
+        deleteBtn.onclick = function () {
+            li.remove();
+        };
+
+        li.appendChild(deleteBtn);
+        document.getElementById("taskList").appendChild(li);
+
+        input.value = "";
+    }
+</script>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Attractive To Do App</title>
+
+<style>
+/* PAGE BACKGROUND */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("https://images.unsplash.com/photo-1506784983877-45594efa4cbe");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 380px;
+    margin: 80px auto;
+    background-image: url("https://images.unsplash.com/photo-1492724441997-5dc865305da7");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px black;
+    color: white;
+}
+
+/* HEADER */
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* DECORATIVE IMAGE */
+.top-image {
+    display: block;
+    margin: auto;
+    width: 80px;
+    border-radius: 50%;
+}
+
+/* INPUT SECTION */
+.input-box {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+input {
+    width: 70%;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #00c6ff;
+    color: black;
+    font-weight: bold;
+}
+
+/* TASK LIST */
+ul {
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    list-style: none;
+    background: rgba(255,255,255,0.85);
+    color: black;
+    margin: 8px 0;
+    padding: 8px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* DELETE BUTTON */
+.delete {
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+/* BOTTOM IMAGE */
+.footer-img {
+    display: block;
+    margin: 15px auto 0;
+    width: 100px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Decorative Image -->
+    <img src="https://cdn-icons-png.flaticon.com/512/4345/4345800.png" class="top-image">
+
+    <h2>My To-Do List</h2>
+
+    <div class="input-box">
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <!-- Bottom Image -->
+    <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" class="footer-img">
+
+</div>
+
+<script>
+function addTask() {
+    let input = document.getElementById("taskInput");
+    let task = input.value;
+
+    if (task === "") {
+        alert("Please enter a task");
+        return;
+    }
+
+    let li = document.createElement("li");
+    li.innerText = task;
+
+    let deleteBtn = document.createElement("button");
+    deleteBtn.innerText = "Delete";
+    deleteBtn.className = "delete";
+
+    deleteBtn.onclick = function() {
+        li.remove();
+    };
+
+    li.appendChild(deleteBtn);
+    document.getElementById("taskList").appendChild(li);
+
+    input.value = "";
+}
+</script>
+
+</body>
+</html>
